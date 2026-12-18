@@ -1,0 +1,6 @@
+{
+  "name": "Cadence Study Planner",
+  "description": "An intelligent study planner that prioritizes subjects, topics, and exam dates to generate personalized daily and weekly study timetables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
